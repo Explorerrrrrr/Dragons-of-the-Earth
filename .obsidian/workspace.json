@@ -11,14 +11,10 @@
             "id": "5a3e4485da6c23de",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Test.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Test"
+              "title": "Новая вкладка"
             }
           }
         ]
@@ -183,11 +179,14 @@
       "templates:Вставить шаблон": false,
       "command-palette:Открыть палитру команд": false,
       "bases:Создать новую базу": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "obsidian-shellcommands:Shell commands: Custom variables": false
     }
   },
   "active": "5a3e4485da6c23de",
   "lastOpenFiles": [
+    "update_lore.js",
+    "Текстовый документ.txt",
     "Test.md"
   ]
 }
